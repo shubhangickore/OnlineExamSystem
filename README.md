@@ -34,6 +34,7 @@ A web-based Online Examination System built using Java Servlets, JSP, JDBC, and 
 | IDE | Eclipse IDE for Enterprise Java |
 
 ## Project Structure
+```
 OnlineExamSystem/
 ├── src/main/java/
 │   ├── model/         → User, Paper, Question, Result, Notice
@@ -45,6 +46,7 @@ OnlineExamSystem/
 │   ├── student/       → Student JSP pages
 │   └── index.jsp      → Login and Register page
 └── README.md
+```
 
 ## Database Setup
 
